@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 74, 74, 74;
+  --background-start-rgb: 250, 249, 246;
+  --background-end-rgb: 250, 249, 246;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      rgb(var(--background-start-rgb)),
+      rgb(var(--background-end-rgb))
+    )
+    #faf9f6;
+  font-family: 'Tajawal', system-ui, sans-serif;
+}
+
+/* RTL adjustments */
+@layer utilities {
+  .space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+    margin-inline-start: 1rem;
+    margin-inline-end: 0px;
+  }
+}
